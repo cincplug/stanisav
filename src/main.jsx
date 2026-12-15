@@ -19,6 +19,11 @@ registerSW({
   immediate: true,
 });
 
+// Remove the navigation cache created by earlier service-worker versions.
+if ("caches" in window) {
+  window.caches.delete("pages").catch(() => {});
+}
+
 // react-markdown + the README aren't needed on the main page, only /article
 const Article = lazy(() => import("./pages/article/Article.jsx"));
 const Capture =

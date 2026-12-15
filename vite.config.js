@@ -35,24 +35,10 @@ export default defineConfig({
       },
       /* eslint-enable camelcase */
       workbox: {
-        // Audio and selfies use the HTTP cache, not the service worker cache.
+        // Keep documents network-only so navigations never fall back to stale HTML.
         globPatterns: ["**/*.{js,css,ttf,svg,png,ico}"],
         globIgnores: ["audio/**", "selfies/**"],
         navigateFallback: null,
-        runtimeCaching: [
-          {
-            urlPattern: ({ request, url }) =>
-              request.mode === "navigate" &&
-              !url.pathname.startsWith("/audio/"),
-            handler: "NetworkFirst",
-            options: {
-              cacheName: "pages",
-              expiration: {
-                maxEntries: 20,
-              },
-            },
-          },
-        ],
       },
       devOptions: {
         enabled: false,
@@ -60,7 +46,8 @@ export default defineConfig({
     }),
   ],
   server: {
-    port: 8081,
+    // Keep dev separate from preview/static servers that may have an installed SW.
+    port: 5173,
     open: true,
   },
   build: {
