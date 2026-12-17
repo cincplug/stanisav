@@ -46,8 +46,8 @@ export default defineConfig({
     }),
   ],
   server: {
-    // Keep dev separate from preview/static servers that may have an installed SW.
-    port: 5173,
+    host: "127.0.0.1",
+    port: 8081,
     open: true,
   },
   build: {
