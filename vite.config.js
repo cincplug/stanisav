@@ -13,7 +13,7 @@ export default defineConfig({
         name: "Stanisav",
         short_name: "Stanisav",
         description:
-          "Stanisav: an animated 3D character who physically visualizes the linguistic properties of the world's languages.",
+          "How human languages could look like if they were cartoon characters, with their linguistic properties shown on a face from a cartoon",
         theme_color: "#070b0f",
         background_color: "#070b0f",
         display: "standalone",

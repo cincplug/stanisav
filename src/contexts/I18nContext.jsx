@@ -6,6 +6,27 @@ const I18nContext = createContext(null);
 // List of RTL ISO 639-3 codes supported by the app
 const RTL_LOCALES = new Set(["ara", "heb", "fas", "urd"]); // Arabic, Hebrew, Persian, Urdu
 
+const setMetaContent = (selector, content) => {
+  const element = document.querySelector(selector);
+  if (element) {
+    element.setAttribute("content", content);
+  }
+};
+
+const updateDocumentMetadata = () => {
+  const title = translate("title");
+  const description = translate("description");
+
+  document.title = title;
+  setMetaContent('meta[name="description"]', description);
+  setMetaContent('meta[property="og:title"]', title);
+  setMetaContent('meta[property="og:description"]', description);
+  setMetaContent('meta[property="og:image:alt"]', description);
+  setMetaContent('meta[name="twitter:title"]', title);
+  setMetaContent('meta[name="twitter:description"]', description);
+  setMetaContent('meta[name="twitter:image:alt"]', description);
+};
+
 export const I18nProvider = ({ children }) => {
   const [locale, setLocale] = useState(defaultLocale);
   const [isLocaleReady, setIsLocaleReady] = useState(true);
@@ -22,6 +43,7 @@ export const I18nProvider = ({ children }) => {
         setIsRtl(rtl);
         document.documentElement.dir = rtl ? "rtl" : "ltr";
         document.documentElement.classList.toggle("rtl", rtl);
+        updateDocumentMetadata();
         setIsLocaleReady(true);
       }
     });

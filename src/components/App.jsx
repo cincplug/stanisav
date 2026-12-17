@@ -85,7 +85,7 @@ function App() {
 
         {!selectedLanguage && (
           <Link className="article-link" to={`article`}>
-            Who's Stanisav?
+            Who's Stanisav anyway?
           </Link>
         )}
       </div>
