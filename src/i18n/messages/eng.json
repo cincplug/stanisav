@@ -1,4 +1,6 @@
 {
+  "title": "Stanisav: Visualisation of languages",
+  "description": "How human languages could look like if they were cartoon characters, with their linguistic properties shown on a face from a cartoon",
   "controls": {
     "showMore": {
       "label": "Show more"
@@ -19,7 +21,7 @@
         "isoCode": "ISO codes",
         "name": "Names in English",
         "nativeName": "Native names",
-        "kavianName": "Kavski"
+        "kavianName": "What?"
       }
     },
     "labelSize": {

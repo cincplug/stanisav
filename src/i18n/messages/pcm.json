@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Turn di order comot"
     },
+    "labelSize": {
+      "label": "Label size"
+    },
     "languageDisplay": {
       "label": "Wetin go show",
       "options": {
         "isoCode": "ISO code dem",
+        "kavianName": "Wetin?",
         "name": "Name dem for Naija",
-        "nativeName": "Native name dem"
+        "nativeName": "Native name dem",
+        "selfie": "Selfie pictures"
       }
-    },
-    "labelSize": {
-      "label": "Label size"
     },
     "showMore": {
       "label": "Show more"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "How human languages for look if dem be cartoon characters, with dia language features wey show for dia cartoon faces",
   "filters": {
     "all": "Everything",
     "allowMultipleChoices": "Make dem fit pick pass one",
@@ -207,5 +210,6 @@
     "filters": "Filter dem",
     "languages": "Language dem",
     "search": "Search"
-  }
+  },
+  "title": "Stanisav: How Languages Dey Look"
 }

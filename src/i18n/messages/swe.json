@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Omvänd ordning"
     },
+    "labelSize": {
+      "label": "Etikettstorlek"
+    },
     "languageDisplay": {
       "label": "Visning",
       "options": {
         "isoCode": "ISO-koder",
+        "kavianName": "Vad?",
         "name": "Namn på svenska",
-        "nativeName": "Namn på originalspråk"
+        "nativeName": "Namn på originalspråk",
+        "selfie": "Selfies"
       }
-    },
-    "labelSize": {
-      "label": "Etikettstorlek"
     },
     "showMore": {
       "label": "Visa mer"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Hur mänskliga språk skulle kunna se ut som tecknade figurer, med sina språkliga egenskaper återspeglade i ansiktsdragen",
   "filters": {
     "all": "Alla",
     "allowMultipleChoices": "Tillåt flera val",
@@ -207,5 +210,6 @@
     "filters": "Filter",
     "languages": "Språk",
     "search": "Sök"
-  }
+  },
+  "title": "Stanisav: Visualisering av språk"
 }

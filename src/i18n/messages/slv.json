@@ -1,27 +1,32 @@
 {
   "controls": {
-    "showMore": {
-      "label": "Prikaži več"
+    "isAutoplay": {
+      "label": "Samodejno predvajanje"
+    },
+    "isBlackboard": {
+      "label": "Tabla"
     },
     "isIdCardVisible": {
       "label": "Osebna izkaznica"
     },
-    "isAutoplay": {
-      "label": "Samodejno predvajanje"
-    },
     "isReverse": {
       "label": "Obrnjen vrstni red"
+    },
+    "labelSize": {
+      "label": "Velikost oznake"
     },
     "languageDisplay": {
       "label": "Prikaz",
       "options": {
         "isoCode": "ISO kode",
+        "kavianName": "Kaj?",
         "name": "Imena v angleščini",
-        "nativeName": "Imena v maternem jeziku"
+        "nativeName": "Imena v maternem jeziku",
+        "selfie": "Selfiji"
       }
     },
-    "labelSize": {
-      "label": "Velikost oznake"
+    "showMore": {
+      "label": "Prikaži več"
     },
     "sortBy": {
       "label": "Razvrščanje",
@@ -39,16 +44,18 @@
         "wordOrder": "Besedni red",
         "wordOrderFlexibility": "Prilagodljivost besednega reda"
       }
-    },
-    "isBlackboard": {
-      "label": "Tabla"
     }
   },
+  "description": "Kako bi bili videti človeški jeziki kot risani junaki, katerih jezikovne značilnosti se odražajo v obraznih potezah",
   "filters": {
     "all": "Vse",
     "allowMultipleChoices": "Dovoli več izbir",
     "results": "Rezultati filtriranja ({count})",
     "title": "Filtriraj po"
+  },
+  "idCard": {
+    "opensInNewTab": "odpre se v novem zavihku",
+    "sourceVideo": "Izvorni video"
   },
   "linguistic": {
     "caseCount": {
@@ -171,9 +178,13 @@
   },
   "menu": {
     "close": "Zapri meni",
-    "open": "Odpri meni",
     "languageSelector": "Jezik aplikacije",
+    "open": "Odpri meni",
     "reset": "Ponastavi"
+  },
+  "overlay": {
+    "emptyFilter": "Za to kombinacijo filtrov ni jezikov. Verjetno ste izbrali preveč filtrov.",
+    "slogan": "Več jezikov znaš, več veljaš"
   },
   "playlist": {
     "controls": "Nadzor predvajalnega seznama",
@@ -181,9 +192,9 @@
     "next": "Naslednja skladba (desna puščica)",
     "pause": "Premor",
     "play": "Predvajaj",
-    "stop": "Ustavi",
     "previous": "Prejšnja skladba (leva puščica)",
     "progress": "{current} od {total}",
+    "stop": "Ustavi",
     "toggleLoop": "Preklopi ponavljanje (tipka L)"
   },
   "search": {
@@ -200,12 +211,5 @@
     "languages": "Jeziki",
     "search": "Iskanje"
   },
-  "overlay": {
-    "slogan": "Več jezikov znaš, več veljaš",
-    "emptyFilter": "Za to kombinacijo filtrov ni jezikov. Verjetno ste izbrali preveč filtrov."
-  },
-  "idCard": {
-    "sourceVideo": "Izvorni video",
-    "opensInNewTab": "odpre se v novem zavihku"
-  }
+  "title": "Stanisav: Vizualizacija jezikov"
 }

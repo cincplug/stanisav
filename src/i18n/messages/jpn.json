@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "逆順"
     },
+    "labelSize": {
+      "label": "ラベルサイズ"
+    },
     "languageDisplay": {
       "label": "表示内容",
       "options": {
         "isoCode": "ISOコード",
+        "kavianName": "何？",
         "name": "日本語の名前",
-        "nativeName": "現地語名"
+        "nativeName": "現地語名",
+        "selfie": "自撮り"
       }
-    },
-    "labelSize": {
-      "label": "ラベルサイズ"
     },
     "showMore": {
       "label": "もっと表示"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "人間の言語がアニメキャラクターになったらどんな姿になる？それぞれの言語的特徴をキャラクターの顔に表現",
   "filters": {
     "all": "すべて",
     "allowMultipleChoices": "複数選択を許可",
@@ -207,5 +210,6 @@
     "filters": "フィルター",
     "languages": "言語",
     "search": "検索"
-  }
+  },
+  "title": "Stanisav：言語のビジュアル化"
 }

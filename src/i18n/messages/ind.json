@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Urutan terbalik"
     },
+    "labelSize": {
+      "label": "Ukuran label"
+    },
     "languageDisplay": {
       "label": "Tampilan",
       "options": {
         "isoCode": "Kode ISO",
+        "kavianName": "Apa?",
         "name": "Nama dalam Bahasa Indonesia",
-        "nativeName": "Nama dalam bahasa asli"
+        "nativeName": "Nama dalam bahasa asli",
+        "selfie": "Swafoto"
       }
-    },
-    "labelSize": {
-      "label": "Ukuran label"
     },
     "showMore": {
       "label": "Tampilkan lebih banyak"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Seperti apa bahasa manusia jika menjadi karakter kartun, dengan ciri-ciri linguistiknya tergambar pada wajah karakter tersebut",
   "filters": {
     "all": "Semua",
     "allowMultipleChoices": "Izinkan beberapa pilihan",
@@ -207,5 +210,6 @@
     "filters": "Filter",
     "languages": "Bahasa",
     "search": "Cari"
-  }
+  },
+  "title": "Stanisav: Visualisasi Bahasa"
 }

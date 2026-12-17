@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "ترتيب عكسي"
     },
+    "labelSize": {
+      "label": "حجم التسمية"
+    },
     "languageDisplay": {
       "label": "العرض",
       "options": {
         "isoCode": "رموز ISO",
+        "kavianName": "ماذا؟",
         "name": "الأسماء بالعربية",
-        "nativeName": "الأسماء المحلية"
+        "nativeName": "الأسماء المحلية",
+        "selfie": "صور سيلفي"
       }
-    },
-    "labelSize": {
-      "label": "حجم التسمية"
     },
     "showMore": {
       "label": "عرض المزيد"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "كيف يمكن أن تبدو اللغات البشرية لو كانت شخصيات كرتونية، مع تجسيد خصائصها اللغوية في ملامح وجوهها",
   "filters": {
     "all": "الكل",
     "allowMultipleChoices": "السماح بتحديدات متعددة",
@@ -207,5 +210,6 @@
     "filters": "التصفية",
     "languages": "اللغات",
     "search": "بحث"
-  }
+  },
+  "title": "ستانيساف: تصوّر اللغات"
 }

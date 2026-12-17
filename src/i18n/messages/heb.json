@@ -1,27 +1,32 @@
 {
   "controls": {
-    "showMore": {
-      "label": "הצג עוד"
+    "isAutoplay": {
+      "label": "הפעלה אוטומטית"
+    },
+    "isBlackboard": {
+      "label": "לוח"
     },
     "isIdCardVisible": {
       "label": "כרטיס זהות"
     },
-    "isAutoplay": {
-      "label": "הפעלה אוטומטית"
-    },
     "isReverse": {
       "label": "סדר הפוך"
+    },
+    "labelSize": {
+      "label": "גודל תווית"
     },
     "languageDisplay": {
       "label": "תצוגה",
       "options": {
         "isoCode": "קודי ISO",
+        "kavianName": "מה?",
         "name": "שמות באנגלית",
-        "nativeName": "שמות בשפת המקור"
+        "nativeName": "שמות בשפת המקור",
+        "selfie": "תמונות סלפי"
       }
     },
-    "labelSize": {
-      "label": "גודל תווית"
+    "showMore": {
+      "label": "הצג עוד"
     },
     "sortBy": {
       "label": "מיון",
@@ -39,16 +44,18 @@
         "wordOrder": "סדר מילים",
         "wordOrderFlexibility": "גמישות סדר מילים"
       }
-    },
-    "isBlackboard": {
-      "label": "לוח"
     }
   },
+  "description": "איך היו נראות שפות אנושיות אילו היו דמויות מצוירות, כשהמאפיינים הלשוניים שלהן באים לידי ביטוי בתווי הפנים שלהן",
   "filters": {
     "all": "הכול",
     "allowMultipleChoices": "אפשר בחירות מרובות",
     "results": "תוצאות סינון ({count})",
     "title": "סנן לפי"
+  },
+  "idCard": {
+    "opensInNewTab": "נפתח בכרטיסייה חדשה",
+    "sourceVideo": "סרטון מקור"
   },
   "linguistic": {
     "caseCount": {
@@ -171,9 +178,13 @@
   },
   "menu": {
     "close": "סגור תפריט",
-    "open": "פתח תפריט",
     "languageSelector": "שפת האפליקציה",
+    "open": "פתח תפריט",
     "reset": "איפוס"
+  },
+  "overlay": {
+    "emptyFilter": "אין שפות התואמות לצירוף הסינון הזה. כנראה בחרת יותר מדי מסננים.",
+    "slogan": "ככל שאתה יודע יותר שפות, כך אתה שווה יותר."
   },
   "playlist": {
     "controls": "בקרות רשימת השמעה",
@@ -181,9 +192,9 @@
     "next": "הטראק הבא (חץ ימינה)",
     "pause": "השהה",
     "play": "נגן",
-    "stop": "עצור",
     "previous": "הטראק הקודם (חץ שמאלה)",
     "progress": "{current} מתוך {total}",
+    "stop": "עצור",
     "toggleLoop": "החלף מצב לולאה (מקש L)"
   },
   "search": {
@@ -200,12 +211,5 @@
     "languages": "שפות",
     "search": "חיפוש"
   },
-  "overlay": {
-    "slogan": "ככל שאתה יודע יותר שפות, כך אתה שווה יותר.",
-    "emptyFilter": "אין שפות התואמות לצירוף הסינון הזה. כנראה בחרת יותר מדי מסננים."
-  },
-  "idCard": {
-    "sourceVideo": "סרטון מקור",
-    "opensInNewTab": "נפתח בכרטיסייה חדשה"
-  }
+  "title": "סטניסאב: המחשה חזותית של שפות"
 }

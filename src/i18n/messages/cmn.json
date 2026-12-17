@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "倒序排列"
     },
+    "labelSize": {
+      "label": "标签大小"
+    },
     "languageDisplay": {
       "label": "显示内容",
       "options": {
         "isoCode": "ISO 代码",
+        "kavianName": "什么？",
         "name": "中文名称",
-        "nativeName": "本地名称"
+        "nativeName": "本地名称",
+        "selfie": "自拍照"
       }
-    },
-    "labelSize": {
-      "label": "标签大小"
     },
     "showMore": {
       "label": "显示更多"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "如果人类语言变成卡通人物，会是什么模样？通过卡通人物的面部特征展现各语言的语言学特点",
   "filters": {
     "all": "全部",
     "allowMultipleChoices": "允许多选",
@@ -207,5 +210,6 @@
     "filters": "筛选",
     "languages": "语言",
     "search": "搜索"
-  }
+  },
+  "title": "Stanisav：语言可视化"
 }

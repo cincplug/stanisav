@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Odwróć kolejność"
     },
+    "labelSize": {
+      "label": "Rozmiar etykiety"
+    },
     "languageDisplay": {
       "label": "Wyświetlanie",
       "options": {
         "isoCode": "Kody ISO",
+        "kavianName": "Co?",
         "name": "Nazwy po polsku",
-        "nativeName": "Nazwy w języku ojczystym"
+        "nativeName": "Nazwy w języku ojczystym",
+        "selfie": "Selfie"
       }
-    },
-    "labelSize": {
-      "label": "Rozmiar etykiety"
     },
     "showMore": {
       "label": "Pokaż więcej"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Jak wyglądałyby języki ludzkie jako postacie z kreskówek, gdyby ich cechy językowe były widoczne w rysach twarzy",
   "filters": {
     "all": "Wszystkie",
     "allowMultipleChoices": "Zezwól na wielokrotny wybór",
@@ -207,5 +210,6 @@
     "filters": "Filtry",
     "languages": "Języki",
     "search": "Szukaj"
-  }
+  },
+  "title": "Stanisav: Wizualizacja języków"
 }

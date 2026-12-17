@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "역순 정렬"
     },
+    "labelSize": {
+      "label": "레이블 크기"
+    },
     "languageDisplay": {
       "label": "표시 내용",
       "options": {
         "isoCode": "ISO 코드",
+        "kavianName": "뭐?",
         "name": "한국어 이름",
-        "nativeName": "현지어 이름"
+        "nativeName": "현지어 이름",
+        "selfie": "셀카"
       }
-    },
-    "labelSize": {
-      "label": "레이블 크기"
     },
     "showMore": {
       "label": "더 보기"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "인간의 언어가 만화 캐릭터라면 어떤 모습일까요? 각 언어의 언어학적 특징을 캐릭터의 얼굴에 표현합니다",
   "filters": {
     "all": "전체",
     "allowMultipleChoices": "다중 선택 허용",
@@ -207,5 +210,6 @@
     "filters": "필터",
     "languages": "언어",
     "search": "검색"
-  }
+  },
+  "title": "스타니사브: 언어 시각화"
 }

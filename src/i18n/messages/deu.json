@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Umgekehrte Reihenfolge"
     },
+    "labelSize": {
+      "label": "Beschriftungsgröße"
+    },
     "languageDisplay": {
       "label": "Anzeige",
       "options": {
         "isoCode": "ISO-Codes",
+        "kavianName": "Was?",
         "name": "Namen auf Deutsch",
-        "nativeName": "Eigennamen"
+        "nativeName": "Eigennamen",
+        "selfie": "Selfies"
       }
-    },
-    "labelSize": {
-      "label": "Beschriftungsgröße"
     },
     "showMore": {
       "label": "Mehr anzeigen"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Wie menschliche Sprachen als Zeichentrickfiguren aussehen könnten, deren sprachliche Eigenschaften sich in ihren Gesichtszügen widerspiegeln",
   "filters": {
     "all": "Alle",
     "allowMultipleChoices": "Mehrfachauswahl erlauben",
@@ -207,5 +210,6 @@
     "filters": "Filter",
     "languages": "Sprachen",
     "search": "Suche"
-  }
+  },
+  "title": "Stanisav: Visualisierung von Sprachen"
 }

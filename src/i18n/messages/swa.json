@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Mpangilio wa nyuma"
     },
+    "labelSize": {
+      "label": "Ukubwa wa lebo"
+    },
     "languageDisplay": {
       "label": "Onyesha",
       "options": {
         "isoCode": "Misimbo ya ISO",
+        "kavianName": "Nini?",
         "name": "Majina kwa Kiswahili",
-        "nativeName": "Majina ya asili"
+        "nativeName": "Majina ya asili",
+        "selfie": "Picha za kujipiga"
       }
-    },
-    "labelSize": {
-      "label": "Ukubwa wa lebo"
     },
     "showMore": {
       "label": "Onyesha zaidi"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Jinsi lugha za binadamu zingeonekana kama zingekuwa wahusika wa katuni, huku sifa zao za kiisimu zikionyeshwa kwenye nyuso zao",
   "filters": {
     "all": "Yote",
     "allowMultipleChoices": "Ruhusu chaguo nyingi",
@@ -207,5 +210,6 @@
     "filters": "Vichujio",
     "languages": "Lugha",
     "search": "Tafuta"
-  }
+  },
+  "title": "Stanisav: Uwakilishi wa Lugha kwa Picha"
 }

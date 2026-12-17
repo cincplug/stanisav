@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Omgekeerde volgorde"
     },
+    "labelSize": {
+      "label": "Labelgrootte"
+    },
     "languageDisplay": {
       "label": "Weergave",
       "options": {
         "isoCode": "ISO-codes",
+        "kavianName": "Wat?",
         "name": "Nederlandse namen",
-        "nativeName": "Inheemse namen"
+        "nativeName": "Inheemse namen",
+        "selfie": "Selfies"
       }
-    },
-    "labelSize": {
-      "label": "Labelgrootte"
     },
     "showMore": {
       "label": "Meer weergeven"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Hoe menselijke talen eruit zouden zien als tekenfilmfiguren, waarbij hun taalkundige eigenschappen zichtbaar zijn in de gezichtskenmerken",
   "filters": {
     "all": "Alle",
     "allowMultipleChoices": "Meerdere keuzes toestaan",
@@ -207,5 +210,6 @@
     "filters": "Filters",
     "languages": "Talen",
     "search": "Zoeken"
-  }
+  },
+  "title": "Stanisav: Visualisatie van talen"
 }

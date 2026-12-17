@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "ප්‍රතිලෝම අනුපිළිවෙල"
     },
+    "labelSize": {
+      "label": "ලේබල් ප්‍රමාණය"
+    },
     "languageDisplay": {
       "label": "ප්‍රදර්ශනය",
       "options": {
         "isoCode": "ISO කේත",
+        "kavianName": "මොකක්ද?",
         "name": "සිංහල නම්",
-        "nativeName": "දේශීය නාම"
+        "nativeName": "දේශීය නාම",
+        "selfie": "සෙල්ෆි"
       }
-    },
-    "labelSize": {
-      "label": "ලේබල් ප්‍රමාණය"
     },
     "showMore": {
       "label": "තවත් පෙන්වන්න"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "මානව භාෂා කාටූන් චරිත වූවා නම් ඒවා කෙබඳු වේවිද? ඒවායේ භාෂාමය ලක්ෂණ කාටූන් මුහුණුවලින් නිරූපණය කෙරේ",
   "filters": {
     "all": "සියල්ල",
     "allowMultipleChoices": "බහු තේරීම් ඉඩ දෙන්න",
@@ -207,5 +210,6 @@
     "filters": "පෙරහන්",
     "languages": "භාෂා",
     "search": "සොයන්න"
-  }
+  },
+  "title": "ස්ටැනිසාව්: භාෂා දෘශ්‍යකරණය"
 }

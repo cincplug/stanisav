@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Ordem inversa"
     },
+    "labelSize": {
+      "label": "Tamanho do rótulo"
+    },
     "languageDisplay": {
       "label": "Exibição",
       "options": {
         "isoCode": "Códigos ISO",
+        "kavianName": "O quê?",
         "name": "Nomes em português",
-        "nativeName": "Nomes na língua nativa"
+        "nativeName": "Nomes na língua nativa",
+        "selfie": "Selfies"
       }
-    },
-    "labelSize": {
-      "label": "Tamanho do rótulo"
     },
     "showMore": {
       "label": "Mostrar mais"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Como seriam as línguas humanas se fossem personagens de desenhos animados, com suas características linguísticas representadas nos traços do rosto",
   "filters": {
     "all": "Todos",
     "allowMultipleChoices": "Permitir seleção múltipla",
@@ -207,5 +210,6 @@
     "filters": "Filtros",
     "languages": "Idiomas",
     "search": "Pesquisar"
-  }
+  },
+  "title": "Stanisav: Visualização das línguas"
 }

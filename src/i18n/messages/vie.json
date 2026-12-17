@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Thứ tự ngược"
     },
+    "labelSize": {
+      "label": "Kích thước nhãn"
+    },
     "languageDisplay": {
       "label": "Hiển thị",
       "options": {
         "isoCode": "Mã ISO",
+        "kavianName": "Gì?",
         "name": "Tên bằng tiếng Việt",
-        "nativeName": "Tên bản ngữ"
+        "nativeName": "Tên bản ngữ",
+        "selfie": "Ảnh tự chụp"
       }
-    },
-    "labelSize": {
-      "label": "Kích thước nhãn"
     },
     "showMore": {
       "label": "Hiển thị thêm"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Ngôn ngữ của con người sẽ trông như thế nào nếu trở thành nhân vật hoạt hình, với các đặc điểm ngôn ngữ học được thể hiện qua nét mặt của nhân vật",
   "filters": {
     "all": "Tất cả",
     "allowMultipleChoices": "Cho phép chọn nhiều",
@@ -207,5 +210,6 @@
     "filters": "Bộ lọc",
     "languages": "Ngôn ngữ",
     "search": "Tìm kiếm"
-  }
+  },
+  "title": "Stanisav: Trực quan hóa ngôn ngữ"
 }

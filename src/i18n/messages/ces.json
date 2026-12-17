@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Obrácené pořadí"
     },
+    "labelSize": {
+      "label": "Velikost popisku"
+    },
     "languageDisplay": {
       "label": "Zobrazení",
       "options": {
         "isoCode": "ISO kódy",
+        "kavianName": "Co?",
         "name": "Názvy v češtině",
-        "nativeName": "Názvy v rodném jazyce"
+        "nativeName": "Názvy v rodném jazyce",
+        "selfie": "Selfie"
       }
-    },
-    "labelSize": {
-      "label": "Velikost popisku"
     },
     "showMore": {
       "label": "Zobrazit více"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Jak by mohly vypadat lidské jazyky jako kreslené postavičky, jejichž jazykové vlastnosti se odrážejí v rysech obličeje",
   "filters": {
     "all": "Vše",
     "allowMultipleChoices": "Povolit více voleb",
@@ -207,5 +210,6 @@
     "filters": "Filtry",
     "languages": "Jazyky",
     "search": "Hledání"
-  }
+  },
+  "title": "Stanisav: Vizualizace jazyků"
 }

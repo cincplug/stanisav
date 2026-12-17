@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Obrnutim redom"
     },
+    "labelSize": {
+      "label": "Veličina"
+    },
     "languageDisplay": {
       "label": "Etikete",
       "options": {
         "isoCode": "ISO kodovi",
-        "name": "Hrvatska imena",
-        "nativeName": "Izvorna imena"
+        "kavianName": "Šta?",
+        "name": "Srpskohrvatska imena",
+        "nativeName": "Izvorna imena",
+        "selfie": "Selfiji"
       }
-    },
-    "labelSize": {
-      "label": "Veličina"
     },
     "showMore": {
       "label": "Još"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Kako bi ljudski jezici izgledali kao crtani likovi, sa svojim jezičkim osobinama prikazanim kroz crte lica",
   "filters": {
     "all": "Svi",
     "allowMultipleChoices": "Višestruki izbor",
@@ -207,5 +210,6 @@
     "filters": "Filteri",
     "languages": "Jezici",
     "search": "Pretraga"
-  }
+  },
+  "title": "Stanisav: Vizuelizacija jezika"
 }

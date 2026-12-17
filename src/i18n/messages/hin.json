@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "उल्टा क्रम"
     },
+    "labelSize": {
+      "label": "लेबल आकार"
+    },
     "languageDisplay": {
       "label": "प्रदर्शन",
       "options": {
         "isoCode": "ISO कोड",
+        "kavianName": "क्या?",
         "name": "हिंदी में नाम",
-        "nativeName": "देशी नाम"
+        "nativeName": "देशी नाम",
+        "selfie": "सेल्फ़ी"
       }
-    },
-    "labelSize": {
-      "label": "लेबल आकार"
     },
     "showMore": {
       "label": "और दिखाएँ"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "अगर मानव भाषाएँ कार्टून पात्र होतीं, तो वे कैसी दिखतीं? उनकी भाषाई विशेषताएँ कार्टून चेहरों पर दिखाई देतीं",
   "filters": {
     "all": "सभी",
     "allowMultipleChoices": "एकाधिक चयन की अनुमति दें",
@@ -207,5 +210,6 @@
     "filters": "फ़िल्टर",
     "languages": "भाषाएँ",
     "search": "खोजें"
-  }
+  },
+  "title": "स्टैनिसाव: भाषाओं का दृश्य चित्रण"
 }

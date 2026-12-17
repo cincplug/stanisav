@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Omvendt rækkefølge"
     },
+    "labelSize": {
+      "label": "Etiketstørrelse"
+    },
     "languageDisplay": {
       "label": "Visning",
       "options": {
         "isoCode": "ISO-koder",
+        "kavianName": "Hvad?",
         "name": "Navne på dansk",
-        "nativeName": "Navne på originalsprog"
+        "nativeName": "Navne på originalsprog",
+        "selfie": "Selfies"
       }
-    },
-    "labelSize": {
-      "label": "Etiketstørrelse"
     },
     "showMore": {
       "label": "Vis mere"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Hvordan menneskesprog kunne se ud som tegneseriefigurer, hvor deres sproglige egenskaber afspejles i figurernes ansigtstræk",
   "filters": {
     "all": "Alle",
     "allowMultipleChoices": "Tillad flere valg",
@@ -207,5 +210,6 @@
     "filters": "Filtre",
     "languages": "Sprog",
     "search": "Søg"
-  }
+  },
+  "title": "Stanisav: Visualisering af sprog"
 }

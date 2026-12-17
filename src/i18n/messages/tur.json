@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Ters sıra"
     },
+    "labelSize": {
+      "label": "Etiket boyutu"
+    },
     "languageDisplay": {
       "label": "Görüntüle",
       "options": {
         "isoCode": "ISO kodları",
+        "kavianName": "Ne?",
         "name": "Türkçe adlar",
-        "nativeName": "Yerel adlar"
+        "nativeName": "Yerel adlar",
+        "selfie": "Selfie'ler"
       }
-    },
-    "labelSize": {
-      "label": "Etiket boyutu"
     },
     "showMore": {
       "label": "Daha fazla göster"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "İnsan dilleri çizgi film karakterleri olsaydı nasıl görünürdü? Dilbilimsel özellikleri karakterlerin yüz hatlarına yansıtılıyor",
   "filters": {
     "all": "Tümü",
     "allowMultipleChoices": "Çoklu seçime izin ver",
@@ -207,5 +210,6 @@
     "filters": "Filtreler",
     "languages": "Diller",
     "search": "Ara"
-  }
+  },
+  "title": "Stanisav: Dillerin Görselleştirilmesi"
 }

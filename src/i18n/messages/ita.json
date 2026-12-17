@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Ordine inverso"
     },
+    "labelSize": {
+      "label": "Dimensione etichetta"
+    },
     "languageDisplay": {
       "label": "Visualizzazione",
       "options": {
         "isoCode": "Codici ISO",
+        "kavianName": "Cosa?",
         "name": "Nomi in italiano",
-        "nativeName": "Nomi nella lingua madre"
+        "nativeName": "Nomi nella lingua madre",
+        "selfie": "Selfie"
       }
-    },
-    "labelSize": {
-      "label": "Dimensione etichetta"
     },
     "showMore": {
       "label": "Mostra di più"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Come apparirebbero le lingue umane se fossero personaggi dei cartoni animati, con le loro caratteristiche linguistiche rappresentate nei tratti del viso",
   "filters": {
     "all": "Tutti",
     "allowMultipleChoices": "Consenti scelte multiple",
@@ -207,5 +210,6 @@
     "filters": "Filtri",
     "languages": "Lingue",
     "search": "Cerca"
-  }
+  },
+  "title": "Stanisav: Visualizzazione delle lingue"
 }

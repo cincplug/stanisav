@@ -1,27 +1,32 @@
 {
   "controls": {
-    "showMore": {
-      "label": "আরও দেখান"
+    "isAutoplay": {
+      "label": "স্বয়ংক্রিয় প্লে"
+    },
+    "isBlackboard": {
+      "label": "ব্ল্যাকবোর্ড"
     },
     "isIdCardVisible": {
       "label": "পরিচয়পত্র"
     },
-    "isAutoplay": {
-      "label": "স্বয়ংক্রিয় প্লে"
-    },
     "isReverse": {
       "label": "বিপরীত ক্রম"
+    },
+    "labelSize": {
+      "label": "লেবেলের আকার"
     },
     "languageDisplay": {
       "label": "প্রদর্শন",
       "options": {
         "isoCode": "ISO কোড",
+        "kavianName": "কী?",
         "name": "ইংরেজিতে নাম",
-        "nativeName": "মাতৃভাষায় নাম"
+        "nativeName": "মাতৃভাষায় নাম",
+        "selfie": "সেলফি"
       }
     },
-    "labelSize": {
-      "label": "লেবেলের আকার"
+    "showMore": {
+      "label": "আরও দেখান"
     },
     "sortBy": {
       "label": "সাজানো",
@@ -39,16 +44,18 @@
         "wordOrder": "শব্দক্রম",
         "wordOrderFlexibility": "শব্দক্রমের নমনীয়তা"
       }
-    },
-    "isBlackboard": {
-      "label": "ব্ল্যাকবোর্ড"
     }
   },
+  "description": "মানুষের ভাষাগুলো কার্টুন চরিত্র হলে কেমন দেখাত, যেখানে তাদের ভাষাগত বৈশিষ্ট্যগুলো কার্টুনের মুখাবয়বে ফুটে উঠত",
   "filters": {
     "all": "সব",
     "allowMultipleChoices": "একাধিক নির্বাচনের অনুমতি দিন",
     "results": "ফিল্টার ফলাফল ({count})",
     "title": "ফিল্টার করুন"
+  },
+  "idCard": {
+    "opensInNewTab": "নতুন ট্যাবে খোলে",
+    "sourceVideo": "মূল ভিডিও"
   },
   "linguistic": {
     "caseCount": {
@@ -171,9 +178,13 @@
   },
   "menu": {
     "close": "মেনু বন্ধ করুন",
-    "open": "মেনু খুলুন",
     "languageSelector": "অ্যাপের ভাষা",
+    "open": "মেনু খুলুন",
     "reset": "পুনরায় সেট করুন"
+  },
+  "overlay": {
+    "emptyFilter": "এই ফিল্টার সমন্বয়ের জন্য কোনো ভাষা নেই। সম্ভবত আপনি অনেক বেশি ফিল্টার নির্বাচন করেছেন।",
+    "slogan": "যত বেশি ভাষা জানবেন, ততই বেশি মূল্যবান আপনি"
   },
   "playlist": {
     "controls": "প্লেলিস্ট নিয়ন্ত্রণ",
@@ -181,9 +192,9 @@
     "next": "পরবর্তী ট্র্যাক (ডান তীর)",
     "pause": "বিরতি",
     "play": "চালান",
-    "stop": "থামান",
     "previous": "পূর্ববর্তী ট্র্যাক (বাম তীর)",
     "progress": "{total}-এর মধ্যে {current}",
+    "stop": "থামান",
     "toggleLoop": "লুপ টগল করুন (L কী)"
   },
   "search": {
@@ -200,12 +211,5 @@
     "languages": "ভাষা",
     "search": "অনুসন্ধান"
   },
-  "overlay": {
-    "slogan": "যত বেশি ভাষা জানবেন, ততই বেশি মূল্যবান আপনি",
-    "emptyFilter": "এই ফিল্টার সমন্বয়ের জন্য কোনো ভাষা নেই। সম্ভবত আপনি অনেক বেশি ফিল্টার নির্বাচন করেছেন।"
-  },
-  "idCard": {
-    "sourceVideo": "মূল ভিডিও",
-    "opensInNewTab": "নতুন ট্যাবে খোলে"
-  }
+  "title": "স্টানিসাভ: ভাষার দৃশ্যায়ন"
 }

@@ -12,16 +12,18 @@
     "isReverse": {
       "label": "Tsarin baya"
     },
+    "labelSize": {
+      "label": "Girman alama"
+    },
     "languageDisplay": {
       "label": "Nuni",
       "options": {
         "isoCode": "Lambobin ISO",
+        "kavianName": "Me?",
         "name": "Sunan da Hausa",
-        "nativeName": "Sunaye na asali"
+        "nativeName": "Sunaye na asali",
+        "selfie": "Hotunan kai"
       }
-    },
-    "labelSize": {
-      "label": "Girman alama"
     },
     "showMore": {
       "label": "Nuna ƙari"
@@ -44,6 +46,7 @@
       }
     }
   },
+  "description": "Yadda harsunan ɗan Adam za su yi kama idan sun kasance jaruman zane mai motsi, inda ake nuna halayen harsunansu a fuskokinsu",
   "filters": {
     "all": "Duka",
     "allowMultipleChoices": "Bari zaɓe da yawa",
@@ -207,5 +210,6 @@
     "filters": "Tacewa",
     "languages": "Harsuna",
     "search": "Bincika"
-  }
+  },
+  "title": "Stanisav: Nuna harsuna a hoto"
 }
