@@ -4,6 +4,9 @@ import { useAppStateContext } from "../../contexts/AppStateContext.jsx";
 import { useDataManager } from "../../hooks/useDataManager.js";
 import { useSelfieCapture } from "./useSelfieCapture.js";
 
+// Angle relative to the camera-facing orientation, in radians.
+const CAPTURE_ROTATION_Y = Math.PI / 12;
+
 export default function Capture() {
   const { data, setData, setIsLoading } = useAppStateContext();
   useDataManager(setData, setIsLoading);
@@ -24,6 +27,7 @@ export default function Capture() {
       languageCode={languageCode}
       position={[0, 0, 102]}
       customSpinSpeed={0}
+      captureRotationY={CAPTURE_ROTATION_Y}
       forcesHighQualityCapture
     />
   );

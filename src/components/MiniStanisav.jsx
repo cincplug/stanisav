@@ -11,6 +11,7 @@ const MiniStanisav = ({
   languageCode,
   position = [0, 0, 100],
   customSpinSpeed,
+  captureRotationY = 0,
   className = "mini-stanisav",
   hasSelfieButton,
   // Forces a preserved, high-DPR framebuffer regardless of the user's
@@ -65,7 +66,8 @@ const MiniStanisav = ({
           languageCode={languageCode}
           position={position}
           isMyStanisav={false}
-          spinSpeed={customSpinSpeed || stanisavSpinSpeed}
+          spinSpeed={customSpinSpeed ?? stanisavSpinSpeed}
+          captureRotationY={captureRotationY}
           isMini
         />
       </Canvas>

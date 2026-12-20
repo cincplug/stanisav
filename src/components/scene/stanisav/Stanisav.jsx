@@ -40,6 +40,7 @@ const Stanisav = ({
   position,
   isMyStanisav,
   spinSpeed,
+  captureRotationY = 0,
   isMotionReduced,
 }) => {
   const lookAroundGroupRef = useRef();
@@ -190,7 +191,7 @@ const Stanisav = ({
 
     scratchEuler.set(
       saltoXRef.current,
-      lookAroundAngleRef.current,
+      lookAroundAngleRef.current + captureRotationY,
       saltoZRef.current,
       "YXZ",
     );
