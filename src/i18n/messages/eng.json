@@ -1,6 +1,7 @@
 {
   "title": "Stanisav: Visualisation of languages",
   "description": "How human languages could look like if they were cartoon characters, with their linguistic properties shown on a face from a cartoon",
+  "whoIsStanisav": "Who's Stanisav anyway?",
   "controls": {
     "showMore": {
       "label": "Show more"

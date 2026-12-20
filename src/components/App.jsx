@@ -17,7 +17,7 @@ import { useMediaQuery } from "../hooks/useMediaQuery.js";
 
 function App() {
   const { active: isAssetLoading } = useProgress();
-  const { isRtl } = useI18nContext();
+  const { isRtl, t } = useI18nContext();
   const { isLoading, data, filters, setFilters, handleCameraFocus } =
     useAppStateContext();
 
@@ -85,7 +85,7 @@ function App() {
 
         {!selectedLanguage && (
           <Link className="article-link" to={`article`}>
-            Who's Stanisav anyway?
+            {t(`whoIsStanisav`)}
           </Link>
         )}
       </div>

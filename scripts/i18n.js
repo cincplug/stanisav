@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename);
 //   node scripts/i18n.js --fix --translate KEY    — same as --fix but auto-translates missing keys via DeepL
 //   node scripts/i18n.js --cleanup                — remove extra keys from all locale files (without adding missing ones)
 //   node scripts/i18n.js --prompt                 — generate prompt.txt for an AI model to translate missing keys
-//   node scripts/i18n.js --apply translations.json — apply AI-returned translations JSON to locale files
+//   node scripts/i18n.js --apply [translations.json] — apply AI-returned translations JSON (defaults to translations.json)
 
 const dir = path.join(__dirname, "../src/i18n/messages");
 const modelFile = "eng.json";
@@ -496,17 +496,16 @@ const args = process.argv.slice(2);
 const apiKeyArg = args.includes("--translate")
   ? args[args.indexOf("--translate") + 1]
   : null;
-const applyFileArg = args.includes("--apply")
-  ? args[args.indexOf("--apply") + 1]
-  : null;
+const applyIndex = args.indexOf("--apply");
+const nextApplyArg = args[applyIndex + 1];
+const applyFileArg =
+  applyIndex !== -1
+    ? nextApplyArg && !nextApplyArg.startsWith("--")
+      ? nextApplyArg
+      : "translations.json"
+    : null;
 
 if (args.includes("--apply")) {
-  if (!applyFileArg) {
-    console.error(
-      "--apply requires a file path, e.g. node scripts/i18n.js --apply translations.json",
-    );
-    process.exit(1);
-  }
   applyTranslations(applyFileArg);
 } else if (args.includes("--prompt")) {
   generatePrompt();
