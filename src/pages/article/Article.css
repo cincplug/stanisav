@@ -24,5 +24,5 @@
 
 .home-link-icon {
   padding: var(--gap-double) var(--gap);
-  transform: rotate(90deg) scale(1.2);
+  transform: scale(1.2);
 }

@@ -24,7 +24,7 @@ if ("caches" in window) {
   window.caches.delete("pages").catch(() => {});
 }
 
-// react-markdown + the README aren't needed on the main page, only /article
+// react-markdown + the localized About content aren't needed on the main page.
 const Article = lazy(() => import("./pages/article/Article.jsx"));
 const Capture =
   import.meta.env.DEV && import.meta.env.MODE === "capture"
